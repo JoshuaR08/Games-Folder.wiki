@@ -1,0 +1,1 @@
+This game is terminal-based and all you have to do is type hit or stay in the terminal. To play again exit the window and rerun it. I will add a play again feature at a later date. Thank you. 
